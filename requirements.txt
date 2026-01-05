@@ -1,0 +1,10 @@
+Flask
+     Flask-CORS
+     spacy
+     transformers
+     torch
+     mysql-connector-python
+     pytesseract
+     pdf2image
+     ollama
+     werkzeug

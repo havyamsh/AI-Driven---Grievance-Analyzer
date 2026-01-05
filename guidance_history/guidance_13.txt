@@ -1,0 +1,3 @@
+Action: Interview the auto-rickshaw driver who transported Ms. Priya Sharma from Rajaji Nagar to Majestic on 06/06/2025 around 10:00 AM, and ask if he noticed anything unusual during the trip.
+Action: Obtain a copy of the CCTV footage from the route taken by the auto rickshaw (Rajaji Nagar to Majestic) around 10:00 AM on 06/06/2025 to see if any suspicious activity is captured.
+Action: Visit Ms. Priya Sharma's residence at No. 58, 2nd Main Road, Rajaji Nagar to inspect the area where she claims her wallet was missing and look for any potential witnesses or surveillance cameras that may have captured the incident.

@@ -1,0 +1,3 @@
+2025-06-10 01:19:25: Action: Check CCTV footage from nearby cameras on Bhanjarahills Road No. 12 for the time frame of 08:00-08:45 PM on 09-06-2025.
+2025-06-10 01:19:25: Action: Interview witnesses who may have seen the incident, specifically those present in the area around 8:30 PM on 09-06-2025.
+2025-06-10 01:19:25: Action: Share the IMEI number and phone model with local mobile service providers to check if there's any information about the stolen phone being used.

@@ -1,0 +1,3 @@
+2025-06-08 23:50:25: Action: Obtain a detailed phone call record from the service provider to identify the source of the fraudulent call.
+2025-06-08 23:50:25: Action: Interview Mr. Nikhil Jain in depth about his bank account information and his interaction with the caller, paying particular attention to the OTP sharing incident.
+2025-06-08 23:50:25: Action: Collaborate with the bank's cybersecurity team to investigate the unauthorized transaction details, including tracing the recipient's identity and location.

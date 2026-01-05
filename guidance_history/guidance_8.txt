@@ -1,0 +1,3 @@
+Action: Check CCTV footage from Main Street parking lot for the time period around 3 PM on June 7, 2025 to capture any suspicious activity related to the theft
+Action: Interview witnesses present at the parking lot during the reported time of theft, and obtain a detailed description of the stolen bike, including make, model, color, and any distinctive features
+Action: Coordinate with local bike shops to report the stolen bike description and provide them with a copy of the police report, asking them to notify if anyone tries to sell or exchange the stolen bike.

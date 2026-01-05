@@ -1,0 +1,3 @@
+2025-09-06 12:26:47: Action: Obtain the CCTV footage from the auto rickshaw route between Rajaji Nagar and Majestic for around 10:00 AM on 06/06/2025.
+2025-09-06 12:26:47: Action: Interview the autorickshaw driver who carried Ms. Priya Sharma to check if any suspicious activity occurred during the ride.
+2025-09-06 12:26:47: Action: Visit the RTO office in Bangalore to report the lost driving license and ask about the process for applying a duplicate license, including required documents and steps to follow.

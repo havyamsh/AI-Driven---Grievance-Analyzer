@@ -1,0 +1,3 @@
+2025-06-10 01:11:14: Action: Collect CCTV footage from Bajara Hills Road, no. 12 around 8:30 PM on 09/06/2025 to verify the incident.
+2025-06-10 01:11:14: Action: Interview witnesses who may have seen the theft of the mobile phone at Bajara Hills Road, no. 12 around 8:30 PM on 09/06/2025.
+2025-06-10 01:11:14: Action: Check with local phone shops and service providers to report the stolen mobile phone description and IMEI number for further assistance in tracking the device.

@@ -1,0 +1,3 @@
+2025-06-10 15:23:15: Action: Obtain the bank's records and check for any suspicious transactions on the account holder's debit card between June 6th and 7th.
+2025-06-10 15:23:15: Action: Interview Mr. Nikhil Jain at his residence (No. 112, 5th Cross, Koramangala 4th Block) to gather more information about the phone call and the bank representative who claimed to be calling him.
+2025-06-10 15:23:15: Action: Request a list of all transactions made on June 6th from the bank's database, along with the recipient's details, to verify the authenticity of the transaction and identify potential leads.
